@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lulu Cai · Academic Homepage</title><meta name="description" content="Lulu Cai is a PhD student at the University of Hong Kong studying robot manipulation, 3D vision, and implicit neural representations."><meta name="theme-color" content="#f9fafb">
+<link rel="alternate" hreflang="zh-CN" href="index.html"><link rel="alternate" hreflang="en" href="en.html">
+<link rel="icon" href="assets/monogram.png"><link rel="stylesheet" href="style.css">
+<script src="language.js" defer></script>
+</head><body id="top"><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap nav"><a href="#top" class="brand" lang="en">Lulu Cai</a>
+<nav class="section-nav" aria-label="Primary navigation"><a href="#news">News</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#service">Academic Service</a></nav>
+<nav class="language-switch" aria-label="Language"><a href="index.html" lang="zh-CN" hreflang="zh-CN">中文</a><a href="en.html" lang="en" hreflang="en" aria-current="page">English</a></nav></div></header>
+<main class="wrap" id="main">
+<section class="profile" aria-labelledby="name"><img class="portrait" src="assets/lulu-cai.webp" width="1200" height="1200" fetchpriority="high" alt="Portrait of Lulu Cai">
+<div class="bio"><h1 id="name">Lulu Cai <span lang="zh-CN">蔡璐璐</span></h1>
+<p>I am a PhD student in the Department of Electrical and Computer Engineering at the University of Hong Kong, advised by <a href="https://yanchaoyang.github.io/">Yanchao Yang</a>. I received my bachelor’s degree in Automation from Zhejiang University.</p><p>My research interests include robot manipulation and 3D vision. My work explores how to estimate camera poses from images, reconstruct 3D scenes, and generate implicit neural representations with hypernetworks.</p>
+<div class="contact"><a href="mailto:lulu01cai@connect.hku.hk">lulu01cai@connect.hku.hk</a><a href="https://scholar.google.com/citations?user=ezNJlh4AAAAJ">Google Scholar</a><a href="https://github.com/lulucai435">GitHub</a><a href="https://openreview.net/profile?id=~Lulu_Cai1">OpenReview</a></div></div></section>
+<section class="section" id="news" aria-labelledby="news-title"><h2 id="news-title">Recent News</h2>
+<ul class="news-list"><li><time datetime="2026-11">Nov 2026</time><span>Our NeurIPS 2026 paper <a href="https://arxiv.org/abs/2611.10509">Hyper-INRs</a> is now on arXiv.</span></li><li><time datetime="2026-05">May 2026</time><span>I was named an <a href="https://icml.cc/Conferences/2026/ProgramCommittee">ICML 2026 Gold Reviewer</a>.</span></li><li><time datetime="2026-01">Jan 2026</time><span>Our paper on dense 3D reconstruction, <a href="#profusion">PROFusion</a>, was accepted to ICRA 2026.</span></li><li><time datetime="2025-02">Feb 2025</time><span>Our visual localization paper <a href="#reloc3r">Reloc3r</a> was accepted to CVPR 2025.</span></li></ul></section>
+<section class="section" id="publications"><h2>Publications</h2><div class="papers"><article class="publication" id="hyper-inrs">
+      <div class="figure"><img width="560" height="338" src="assets/hyper-inrs.webp" alt="Generated faces and 3D chairs compared with baselines and ground truth" loading="lazy"></div>
+      <div class="paper-body"><p class="venue" lang="en">NeurIPS 2026</p>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2611.10509">Scaling Optimization-Oriented Hypernetworks for Implicit Neural Representations</a></h3>
+        <p class="authors" lang="en"><strong>Lulu Cai</strong>, Hanxiang Ren, Siyan Dong, Li Sun, Jiefeng Wu, Youyi Zheng, Yi Ma, Yanchao Yang</p>
+        <p class="summary">A hypernetwork represents each output neuron’s weights with a token and updates the tokens through cross-attention, generating a full implicit neural representation in one forward pass.</p>
+        <div class="paper-links" aria-label="Scaling Optimization-Oriented Hypernetworks for Implicit Neural Representations"><a href="https://arxiv.org/abs/2611.10509">arXiv</a> <a href="https://github.com/lulucai435/hyper-inrs">Code</a></div>
+      </div></article>
+<article class="publication" id="profusion">
+      <div class="figure"><img width="560" height="338" src="assets/profusion.webp" alt="An indoor 3D map reconstructed from RGB-D video" loading="lazy"></div>
+      <div class="paper-body"><p class="venue" lang="en">ICRA 2026</p>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2509.24236">PROFusion: Robust and Accurate Dense Reconstruction via Camera Pose Regression and Optimization</a></h3>
+        <p class="authors" lang="en">Siyan Dong, Zijun Wang, <strong>Lulu Cai</strong>, Yi Ma, Yanchao Yang</p>
+        <p class="summary">To reconstruct scenes during fast camera motion, PROFusion predicts relative poses from consecutive RGB-D frames and refines them against the evolving 3D map.</p>
+        <div class="paper-links" aria-label="PROFusion: Robust and Accurate Dense Reconstruction via Camera Pose Regression and Optimization"><a href="https://arxiv.org/abs/2509.24236">arXiv</a> <a href="https://github.com/siyandong/PROFusion">Code</a></div>
+      </div></article>
+<article class="publication" id="reloc3r">
+      <div class="figure"><img width="560" height="338" src="assets/reloc3r.webp" alt="Landmark image pairs and their relative camera poses" loading="lazy"></div>
+      <div class="paper-body"><p class="venue" lang="en">CVPR 2025</p>
+        <h3 lang="en"><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Dong_Reloc3r_Large-Scale_Training_of_Relative_Camera_Pose_Regression_for_Generalizable_CVPR_2025_paper.html">Reloc3r: Large-Scale Training of Relative Camera Pose Regression for Generalizable, Fast, and Accurate Visual Localization</a></h3>
+        <p class="authors" lang="en">Siyan Dong, Shuzhe Wang, Shaohui Liu, <strong>Lulu Cai</strong>, Qingnan Fan, Juho Kannala, Yanchao Yang</p>
+        <p class="summary">Trained on roughly eight million image pairs, Reloc3r estimates relative camera poses and combines predictions from multiple reference views to localize a camera in a new scene.</p>
+        <div class="paper-links" aria-label="Reloc3r: Large-Scale Training of Relative Camera Pose Regression for Generalizable, Fast, and Accurate Visual Localization"><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Dong_Reloc3r_Large-Scale_Training_of_Relative_Camera_Pose_Regression_for_Generalizable_CVPR_2025_paper.html">Paper</a> <a href="https://arxiv.org/abs/2412.08376">arXiv</a> <a href="https://github.com/ffrivera0/reloc3r">Code</a></div>
+      </div></article>
+<article class="publication" id="sg-nerf">
+      <div class="figure"><img width="560" height="338" src="assets/sg-nerf.webp" alt="Statue surfaces from seven reconstruction methods with magnified details" loading="lazy"></div>
+      <div class="paper-body"><p class="venue" lang="en">ECCV 2024</p>
+        <h3 lang="en"><a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/8870_ECCV_2024_paper.php">SG-NeRF: Neural Surface Reconstruction with Scene Graph Optimization</a></h3>
+        <p class="authors" lang="en">Yiyang Chen, Siyan Dong, Xulong Wang, <strong>Lulu Cai</strong>, Youyi Zheng, Yanchao Yang</p>
+        <p class="summary">When initial camera poses are unreliable, a scene graph estimates confidence across views and guides joint optimization of camera poses and surface geometry.</p>
+        <div class="paper-links" aria-label="SG-NeRF: Neural Surface Reconstruction with Scene Graph Optimization"><a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/8870_ECCV_2024_paper.php">Paper</a> <a href="https://arxiv.org/abs/2407.12667">arXiv</a> <a href="https://github.com/Iris-cyy/SG-NeRF">Code</a></div>
+      </div></article></div></section>
+<section class="section" id="education"><h2>Education</h2><dl><div class="edu-row"><dt>The University of Hong Kong</dt><dd>PhD in Electrical and Computer Engineering, in progress</dd><dd class="dates">Sep 2024 – present</dd></div><div class="edu-row"><dt>Zhejiang University</dt><dd>BEng in Automation</dd><dd class="dates">Sep 2020 – Jun 2024</dd></div></dl></section>
+<section class="section service" id="service"><h2>Academic Service</h2>
+<p><strong>Conference reviewer</strong><span>ICML, AAAI, ICRA, CVPR</span></p>
+<p><strong>Recognition</strong><span lang="en">ICML 2026 Gold Reviewer</span></p></section>
+</main></body></html>
